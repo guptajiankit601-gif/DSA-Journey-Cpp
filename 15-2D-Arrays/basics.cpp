@@ -8,7 +8,7 @@ int main(){
     // int arr[3][4] = {{1,11,111,1111}, {2,22,222,2222}, {3,33,333,3333}};
 
     // Taking input ->row wise input
-
+    cout<< "Enter the elements: ";
     for(int row = 0; row<3; row++){
         for(int col = 0; col<4; col++){
             cin>>arr[row][col];
@@ -22,6 +22,7 @@ int main(){
     //     }
     // }
     // Printing 2d Array
+    cout<< "Printing the array: ";
     for(int row = 0; row<3; row++){
         for(int col = 0; col<4; col++){
             cout<<arr[row][col]<<" ";
