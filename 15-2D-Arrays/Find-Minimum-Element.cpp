@@ -16,7 +16,6 @@ int main(){
             }
         }
     }
-    
     cout<<"Minimum Element is: "<<mini;
     cout<<endl;
 
