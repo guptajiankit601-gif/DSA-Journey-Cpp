@@ -14,7 +14,6 @@ int main(){
             cin>>arr[row][col];
         }
     }
-    
     // Taking input ->column wise input
     // for(int row = 0; row<4; row++){
     //     for(int col = 0; col<3; col++){
