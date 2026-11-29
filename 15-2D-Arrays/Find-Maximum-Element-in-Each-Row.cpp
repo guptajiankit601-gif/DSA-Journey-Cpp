@@ -17,6 +17,5 @@ int main(){
         cout<<"Row "<<row + 1<<" Maximum = "<<maxi;
         cout<<endl;
     }
-
     return 0;
 }
