@@ -16,4 +16,6 @@ int main(){
 
     int i = 3;
     cout<<i[arr]<<endl;
+
+    return 0;
 }
