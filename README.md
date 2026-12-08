@@ -2,7 +2,7 @@
 
 Welcome to my **Data Structures and Algorithms Journey!** 👋
 
-This repository documents my learning journey of mastering **DSA using C++**, improving problem-solving skills, and preparing for technical interviews, internships, and software development opportunities.
+This repository documents my journey of mastering **DSA using C++**, improving problem-solving skills, and preparing for technical interviews, internships, and software development opportunities.
 
 I'm consistently learning new concepts, solving coding problems, and maintaining a record of my progress.
 
@@ -11,8 +11,8 @@ I'm consistently learning new concepts, solving coding problems, and maintaining
 ## 🧑‍💻 About This Repository
 
 - 📌 Learning Data Structures and Algorithms using C++
-- 💡 Practicing problem-solving through LeetCode
-- 🎯 Strengthening logical thinking and coding skills
+- 💡 Practicing problems on LeetCode
+- 🎯 Strengthening logical thinking and problem-solving skills
 - 📚 Maintaining organized solutions and important concepts
 - 🚀 Preparing for internships and technical placements
 
@@ -22,7 +22,7 @@ I'm consistently learning new concepts, solving coding problems, and maintaining
 
 - Build strong DSA fundamentals.
 - Improve logical thinking and problem-solving abilities.
-- Develop an understanding of time and space complexity.
+- Understand time and space complexity.
 - Solve problems from LeetCode and other coding platforms.
 - Write clean, optimized, and efficient C++ code.
 - Maintain consistency through daily practice.
@@ -71,7 +71,15 @@ I'm consistently learning new concepts, solving coding problems, and maintaining
 
 ## 🛠️ Tech Stack & Tools
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \</p>
+<p align="left">
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</p>
 
 ---
 
@@ -93,15 +101,17 @@ My practice focuses on:
 
 > Consistency over perfection. Understanding over memorization.
 
-I believe that becoming a better programmer is a continuous process of learning, practicing, making mistakes, and improving every day.
+I believe becoming a better programmer is a continuous process of learning, practicing, making mistakes, and improving every day.
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/guptajiankit601-gif](https://github.com/guptajiankit601-gif)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/ankit-gupta-37b7a13a0](https://www.linkedin.com/in/ankit-gupta-37b7a13a0)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:guptajiankitankit601\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guptajiankit601-gif)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-gupta-37b7a13a0)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guptajiankitankit601@gmail.com)
 
-📧 **Email:** [guptajiankitankit601@gmail.com](mailto\:guptajiankitankit601@gmail.com)
+📧 **Email:** guptajiankitankit601@gmail.com
 
 ---
 
