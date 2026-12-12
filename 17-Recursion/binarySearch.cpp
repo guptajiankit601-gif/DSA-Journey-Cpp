@@ -24,9 +24,9 @@ int binarySearch(int *arr,int s,int e,int k){
 int main(){
     int arr[6] = {2,4,6,10,14,16};
     int size = 6;
-    int key = 18;
+    int key = 16;
 
-    cout<<"Present or not "<<binarySearch(arr,0,5,key)<<endl;
+    cout<<"Present or not "<<binarySearch(arr,0,size-1,key)<<endl;
 
     return 0;
 }
