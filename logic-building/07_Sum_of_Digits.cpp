@@ -8,8 +8,10 @@ int main(){
 
     int sum = 0;
 
-    for(int i = 1; i <= n; i++){
-        sum += i;
+    while(n != 0){
+        int digit = n % 10;
+        sum += digit;
+        n /= 10;
     }
     cout<<"Total Sum is: "<<sum<<endl;
 
