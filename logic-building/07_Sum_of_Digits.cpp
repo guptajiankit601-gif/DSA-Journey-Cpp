@@ -9,7 +9,7 @@ int main(){
     int sum = 0;
 
     while(n != 0){
-        int digit = n % 10;
+        int digit = abs(n % 10);
         sum += digit;
         n /= 10;
     }
