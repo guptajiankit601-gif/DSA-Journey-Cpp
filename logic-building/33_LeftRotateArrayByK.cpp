@@ -1,7 +1,6 @@
-#include <iostream>
-#include <algorithm>
+#include<iostream>
+#include<algorithm>
 using namespace std;
-
 void leftRotate(int arr[], int n, int k) {
 
     k = k % n;
