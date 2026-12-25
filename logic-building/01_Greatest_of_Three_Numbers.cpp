@@ -21,7 +21,7 @@ int main(){
         greatest = c;
     }
 
-    cout<<"Greatest number: "<<greatest<<endl;
+    cout << "Greatest number: " << greatest << endl;
     
     return 0;
 }
