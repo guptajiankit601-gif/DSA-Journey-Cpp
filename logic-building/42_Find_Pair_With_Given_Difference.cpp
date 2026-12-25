@@ -1,5 +1,4 @@
 #include<iostream>
-#include<cstdlib>
 using namespace std;
 
 bool findPair(int arr[], int n, int difference) {
