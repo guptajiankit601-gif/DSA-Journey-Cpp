@@ -1,4 +1,4 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
 
 void findCommon(int arr1[], int n, int arr2[], int m) {
